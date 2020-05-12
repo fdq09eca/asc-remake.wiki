@@ -18,7 +18,7 @@
 # Before sending
 
 - Check up the Centre activities within the reporting period
-- Find receipts-softcopy in the Dropbox(ERC share/APEC Study Centre)
+- Find receipts-softcopy in the Dropbox(`ERC share/APEC Study Centre`)
   - You need access permission from Prof Sung if you use your account.
 - attach and scan all the documents
   - RA salary (provide proof upon request)
