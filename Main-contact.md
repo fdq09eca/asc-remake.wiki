@@ -1,5 +1,3 @@
-# Main contact
-
 RA will work closely with the following people for daily routine and report handling purpose.
 
 |      Type      |     Name      |   Tel.    |                          Email                          |      Add      |
@@ -10,3 +8,7 @@ RA will work closely with the following people for daily routine and report hand
 | IT Technician  |  Robert Chai  | 3943 1353 |      [rchai@cuhk.edu.hk](mailto:rchai@cuhk.edu.hk)      |    ELB-508    |
 |   TID-HKGov    |  Steve Chan   | 9485 8293 |        [Steve Chan](mailto:stevechan@tid.gov.hk)        |      TID      |
 |   TID-HKGov    | Gordon Cheung | 3943 1353 |     [Gordon Cheung](mailto:gordoncheung@tid.gov.hk)     |      TID      |
+
+for more information: 
+1. https://ocd.cuhk.edu.hk/search/Access/Login?ReturnUrl=%2Fsearch%2F
+2. https://www.tid.gov.hk/cindex.html
