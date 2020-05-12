@@ -37,7 +37,7 @@ The website should contain pages for APEC newsfeed and the Centre publication di
   - [ ] constant newsfeed update: open a blog for newsfeed
 
 #### Hosting an international conference in Hong Kong
-> An international conference about * MSMEs Development and Policy* will held in Hong Kong around the 4<sup>th</sup> year or the 5<sup>th</sup> year term (2020 - 2021). Key APEC government officials, scholars, representatives of various MSME associations and businesses, NGOs, the media, etc., will be invited to attend this conference established
+> An international conference about *MSMEs Development and Policy* will held in Hong Kong around the 4<sup>th</sup> year or the 5<sup>th</sup> year term (2020 - 2021). Key APEC government officials, scholars, representatives of various MSME associations and businesses, NGOs, the media, etc., will be invited to attend this conference established
 
 
 To-Do List:
