@@ -1,5 +1,7 @@
 # Administrative
 
+If you encounter any administrative problem, always make sure that you are asking the **right** person.
+
 ## General Expenditure
 
 - Keep every original receipt, you will need it for [payment voucher](./forms/payment_voucher.pdf)
