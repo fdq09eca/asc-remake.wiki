@@ -1,3 +1,5 @@
+# Administrative
+
 ## General Expenditure
 
 - Keep every original receipt, you will need it for [payment voucher](./forms/payment_voucher.pdf)
@@ -10,7 +12,7 @@
 - Clearly address the addressee name and department
 - Put it to out-tray with [Ling](#main-contact) instruction
 
-### External Posting
+## External Posting
 
 - Fill the [external mail form](./forms/ex_mail_form.pdf)
 - Obtain ERC department head's signature for approval
