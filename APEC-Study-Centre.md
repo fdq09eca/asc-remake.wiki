@@ -1,5 +1,3 @@
-# APEC Study Centre
-
 ## MSME
 
 |                                Activities                                |       Deliverable       |
@@ -34,13 +32,17 @@ To be completed:
 |    E-learning Platform     |         -         |
 
 **Completed:**
-[Academic Articles](https://erc.cuhk.edu.hk/publications/air-connectivity-in-apec-development-and-challenges/)
-Conference Session
+
+1. Academic Articles
+   1. [Air Connectivity in APEC Development and Challenges](https://erc.cuhk.edu.hk/publications/air-connectivity-in-apec-development-and-challenges/)
+2. Conference Session
+   1. [22nd ATRS](https://erc.cuhk.edu.hk/apec%20study%20centre/atrs-world-conference/)
 
 **To be completed:**
-Academic Research Projects
-Study Reports
-E-learning Platform
+
+1. Academic Research Projects
+2. Study Reports
+3. E-learning Platform
 
 ## FTAAP
 
@@ -51,7 +53,8 @@ E-learning Platform
 
 **Completed:**
 
-1. [FTAAP Conference Sessions](https://erc.cuhk.edu.hk/apec%20study%20centre/seminar-on-free-trade-and-globalisation/)
+1. FTAAP Conference Sessions
+   1. [Seminar On Free Trade and Globalisation](https://erc.cuhk.edu.hk/apec%20study%20centre/seminar-on-free-trade-and-globalisation/)
 
 **To be completed:**
 
@@ -69,15 +72,18 @@ E-learning Platform
 
 **Completed:**
 
-1. APEC Student Summit 2018
+1. APEC Student Summit
+   1. [2018](https://erc.cuhk.edu.hk/apec%20study%20centre/human%20capital%20development/international-student-summit/)
 2. Teaching cases:
-   1. Invisible Trade
+   1. [Invisible Trade](https://erc.cuhk.edu.hk/apec%20study%20centre/human%20capital%20development/teaching-cases-invisible-trade/)
 
 **To be completed:**
 
 1. APEC Student Summit: Dec 2020
 2. Summit publication
+   1. [2018](./docs/FTAAP/ISS2018_report.pdf)
+   2. 2020
 3. Teaching cases
-   1. Balance of Payment
+   1. Balance of Payment [in progress]
    2. unilateral trade policy
 4. E-learning platform
