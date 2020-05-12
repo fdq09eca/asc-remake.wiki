@@ -4,15 +4,15 @@
 - Scan it as soon as you got any original receipt. 
   - Some of them will fade, you will need the copy for the later reference, e.g. TID half-year report.
   
-## Posting
+# Posting
 
-### internal
+## internal
 
 - Reuse the envelope
 - Clearly address the addressee name and department
 - Put it to out-tray with @Ling instruction
 
-### external
+## external
 
 - Fill the [external mail form](./forms/ex_mail_form.pdf)
 - Obtain ERC department head's signature for approval
