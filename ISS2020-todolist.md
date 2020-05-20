@@ -43,7 +43,7 @@ The following list is the things to decide in priority order before execution
 | Things to decide | Suggested |
 | :------------------: | :----------------------------------------------------------------------------------------------: |
 | Lenght | 3 D 2 N |
-| Start period | ? May 2020 |
+| Start period | ? Dec 2020 |
 | Venues | mainly CUHK campus room booking, and ask for agreement if there is visiting activity |
 | Accomdation | Hayatt (oral quotation), after confirming date and total number of foregin participant |
 | Application period | ? Feb 2020 - ? Mar 2020 |
